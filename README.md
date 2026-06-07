@@ -6,7 +6,7 @@
 
 # ⚡ Prolayjit Biswas
 ### Electronics Engineering Student @ MAKAUT • Maker & IoT Builder
-**Maulana Abul Kalam Azad University of Technology, West Bengal**
+**Maulana Abul Kalam Azad University of Technology, West Bengal** | Batch 2024–2028
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=20&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Learning+Electronics+%E2%9A%A1+Code+%2B+Circuits;Routing+PCBs+%7C+Writing+Firmware;Building+IoT+Projects+%7C+Connecting+to+the+Web" alt="Typing Animation" />
@@ -33,7 +33,7 @@
 
 ## 🚀 About Me
 
-I'm a B.Tech Electronics engineering student specializing in VLSI at **MAKAUT, Kolkata** (2023 - Present). I spend my free time designing circuits, soldering prototypes, writing firmware, and building web dashboards to monitor devices remotely.
+I'm a B.Tech Electronics engineering student specializing in VLSI at **MAKAUT, Kolkata** (Batch **2024–2028**). I spend my free time designing circuits, soldering prototypes, writing firmware, and building web dashboards to monitor devices remotely.
 
 *   **What I'm interested in**: High-speed PCB layout, microcontrollers, wireless communication (RF/LoRa), digital design in Verilog, and full-stack web development.
 *   **How I learn**: By making mistakes, building projects, participating in hackathons, and writing about my journey.
@@ -246,7 +246,7 @@ I am deeply passionate about the intersection of hardware and software. My techn
 
 | Certificate | Provider | Status |
 | :--- | :--- | :--- |
-| Electronics Engineering Core Curriculum | MAKAUT B.Tech Program | 🟡 In Progress (2023–2027) |
+| Electronics Engineering Core Curriculum | MAKAUT B.Tech Program | 🟡 In Progress (2024–2028) |
 | PCB Design with KiCAD | Self-study / Community Resources | ✅ Completed |
 | MQTT & IoT Protocols | Self-study | ✅ Completed |
 | Next.js & React (Full-Stack) | Self-study / Docs | ✅ Completed |
@@ -267,33 +267,6 @@ I am actively exploring the following research areas as part of my undergraduate
 *   🧠 **Edge AI on Microcontrollers** — TinyML, running inference on ESP32/STM32 for on-device decisions
 *   🔬 **VLSI & Custom IC Design** — RTL simulation, synthesis flows, and eventually custom ASIC concepts
 *   🛰️ **Satellite & GPS Positioning** — Sensor fusion of GPS + IMU for accurate localization in robotics
-
----
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                   LEARNING JOURNEY                      -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-## 📚 Learning Journey
-
-```
-2023 ─── Started B.Tech Electronics @ MAKAUT
-          └─ First circuit, first Arduino sketch
-2024 ─── Joined college technical club
-          └─ Built first PCB from scratch in KiCAD
-          └─ Won Best Freshers @ Anweshan '24
-          └─ SIH — cleared internal round (did not reach national finals)
-          └─ ZYRO Hackathon Finalist (RescueBOT — no podium)
-2025 ─── Won MAKATHON '25 (Women Safety Wearable) 🏆
-          └─ Won Coding Ninja Hackathon — Campus Connect 🏆
-          └─ Hackeentine Series 6 — Event Management Website, Top 10
-          └─ Built AgriSense Pro with AI integration
-          └─ GPS Multi-Cloud Tracker deployed
-          └─ Exploring 4-layer PCB routing & FreeRTOS
-2026 ─── Learning TinyML & Edge AI on MCUs (ongoing)
-          └─ Investigating LPWAN mesh deployments
-          └─ Deepening Verilog & FPGA skills
-```
 
 ---
 
@@ -336,14 +309,6 @@ I am actively exploring the following research areas as part of my undergraduate
 
 </div>
 
-### 🗣️ Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prolayjit-B14&layout=donut&theme=nord&hide_border=true&langs_count=8" alt="Most Used Languages Donut" />
-
-</div>
-
 ### 🏆 GitHub Trophies
 
 <div align="center">
@@ -363,19 +328,82 @@ I am actively exploring the following research areas as part of my undergraduate
 
 ## 📅 Project Timeline
 
+### 🗓️ Visual Timeline
+
+```mermaid
+timeline
+    title Prolayjit Biswas — Engineering Journey (2024–2028)
+    section Year 1 · 2024
+        Aug 2024 : Started B.Tech Electronics @ MAKAUT
+                 : Batch 2024–2028
+        Nov 2024 : Won Best Freshers @ Anweshan '24
+                 : Library Management System
+        Nov 2024 : SIH Internal Round Cleared
+                 : Wearable Safety Mesh
+        Dec 2024 : ZYRO Hackathon Finalist
+                 : RescueBOT Rover
+    section Year 2 · 2025
+        Feb 2025 : 🏆 Won MAKATHON '25
+                 : Women Safety Wearable
+        Mar 2025 : 🏆 Won Coding Ninja Hackathon
+                 : Campus Connect
+        Apr 2025 : 🏅 Hackeentine Series 6 Top 10
+                 : Event Management Website
+        May 2025 : AgriSense Pro Deployed
+                 : ESP32 + Gemini AI Soil Monitor
+        Jul 2025 : GPS Multi-Cloud Tracker
+                 : Email HTML Map Alerts
+        Dec 2025 : 4-Layer PCB & FreeRTOS
+                 : Deep Embedded Systems Study
+    section Year 3 · 2026
+        Jan 2026 : TinyML Edge AI on MCUs
+                 : Exploration Phase
+        Jun 2026 : LPWAN + Verilog/FPGA
+                 : Ongoing Research
+    section Year 4 · 2027
+        2027 : Final Year Project
+             : Advanced Capstone Work
+    section Graduation · 2028
+        2028 : B.Tech Graduation
+             : MAKAUT Electronics (VLSI)
 ```
- Q1 2024  ▸ Library Management System (Anweshan '24 — Best Freshers Team)
- Q2 2024  ▸ First custom PCB routed in KiCAD
- Q3 2024  ▸ Smart India Hackathon — Internal Round Cleared (Wearable Safety Mesh; did not reach national finals)
- Q4 2024  ▸ RescueBOT Rover — ZYRO Hackathon Finalist (no podium finish)
- Q1 2025  ▸ Women Safety Wearable — MAKATHON '25 Winner 🏆
- Q2 2025  ▸ Coding Ninja Hackathon — Campus Connect 🏆 Winner
-           ▸ Hackeentine Series 6 — Event Management Website, Top 10
-           ▸ AgriSense Pro — ESP32 + AI soil monitoring platform
- Q3 2025  ▸ GPS Multi-Cloud Tracker — deployed with email HTML map alerts
- Q4 2025  ▸ 4-layer PCB design study; FreeRTOS task scheduler experiments
- Q1 2026  ▸ TinyML / Edge AI on MCUs — exploration phase
-           ▸ LPWAN mesh deployment research
+
+### 📋 Detailed Timeline (Month by Month)
+
+```
+ ──────────────────────── YEAR 1 · 2024 ────────────────────────
+
+  Aug 2024  ▸ Enrolled in B.Tech Electronics (VLSI) @ MAKAUT [Batch 2024–2028]
+  Sep 2024  ▸ First Arduino sketch — beginning of embedded journey
+  Oct 2024  ▸ Joined college technical / maker club
+  Nov 2024  ▸ Built first PCB from scratch in KiCAD
+  Nov 2024  ▸ 🏅 Best Freshers Team @ Anweshan '24 — Library Management System
+  Nov 2024  ▸ SIH — Wearable Safety Mesh (cleared internal round; no national finals)
+  Dec 2024  ▸ 🤖 ZYRO Hackathon Finalist — RescueBOT Rover (no podium finish)
+
+ ──────────────────────── YEAR 2 · 2025 ────────────────────────
+
+  Feb 2025  ▸ 🏆 Won MAKATHON '25 — Women Safety Wearable (Hardware Lead)
+  Mar 2025  ▸ 🏆 Won Coding Ninja Hackathon — Campus Connect
+  Apr 2025  ▸ 🏅 Hackeentine Series 6 — Event Management Website, Top 10
+  May 2025  ▸ 🌾 AgriSense Pro — ESP32 + NPK sensors + Gemini AI + MQTT dashboard
+  Jul 2025  ▸ 🛰️ GPS Multi-Cloud Tracker — NEO-6M + LocationIQ + email HTML alerts
+  Sep 2025  ▸ 🟢 4-Layer PCB routing study (KiCAD, controlled impedance, RF traces)
+  Dec 2025  ▸ 🧠 FreeRTOS task scheduling experiments on STM32 / ESP32
+
+ ──────────────────────── YEAR 3 · 2026 ────────────────────────
+
+  Jan 2026  ▸ 🤖 TinyML / Edge AI on MCUs — inference on ESP32/STM32
+  Mar 2026  ▸ 📡 LPWAN mesh network research — LoRaWAN topology experiments
+  Jun 2026  ▸ ⚡ Deepening Verilog + FPGA skills in Vivado (ongoing)
+
+ ──────────────────────── YEAR 4 · 2027 ────────────────────────
+
+  2027      ▸ 🎯 Final Year Project (Planned)
+
+ ──────────────────────── GRADUATION · 2028 ────────────────────
+
+  2028      ▸ 🎓 B.Tech Electronics (VLSI) Graduation @ MAKAUT
 ```
 
 ---
@@ -420,23 +448,6 @@ I am actively exploring the following research areas as part of my undergraduate
 *   🌾 *Integrating MQTT + Gemini AI for real-time soil diagnostics* *(Planned)*
 
 > 💡 Follow me on [Twitter/X](https://x.com/pro_lay04) or connect on [LinkedIn](https://www.linkedin.com/in/prolayjit-biswas/) for updates when articles go live.
-
----
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--              WORKSHOPS & EVENTS                         -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-## 🎪 Workshops & Events
-
-| Event | Type | Role | Year |
-| :--- | :--- | :--- | :--- |
-| MAKATHON '25 | Hackathon | Participant & Hardware Lead | 2025 |
-| Coding Ninja Hackathon | Coding Hackathon | Developer — **Winner** 🏆 | 2025 |
-| Hackeentine Series 6 | Hackathon | Web Developer — **Top 10** | 2025 |
-| ZYRO Hackathon | Robotics Competition | Participant & Rover Engineer — Finalist (no podium) | 2024 |
-| Smart India Hackathon (SIH) | National Hackathon | Team Member — Internal Round Only | 2024 |
-| Anweshan '24 | College Tech Fest | Team Participant — Best Freshers | 2024 |
 
 ---
 
@@ -598,10 +609,10 @@ If my projects, write-ups, or open-source work have helped you, consider support
 | 🔑 | Info |
 | :--- | :--- |
 | 🎓 **Education** | B.Tech Electronics (VLSI), MAKAUT, Kolkata |
-| 📅 **Batch** | 2023 – 2027 |
+| 📅 **Batch** | 2024 – 2028 |
 | 🌍 **Location** | West Bengal, India |
 | 💡 **Specialty** | Embedded Systems, PCB Design, IoT, Full-Stack |
-| 🏆 **Top Achievement** | MAKATHON '25 Winner + SIH National Finalist |
+| 🏆 **Top Achievement** | MAKATHON '25 Winner + Coding Ninja Hackathon Winner |
 | 🌐 **Portfolio** | [prolayjitbiswas.vercel.app](https://prolayjitbiswas.vercel.app/) |
 | 📧 **Email** | prolayjitbiswas2004@gmail.com |
 | 💬 **Languages** | English, Bengali, Hindi |
@@ -638,25 +649,6 @@ If my projects, write-ups, or open-source work have helped you, consider support
 *   **Open-Source Community** — Arduino, ESP-IDF, KiCAD, Next.js, and every library author whose code powers my projects.
 *   **GitHub** — for making it easy to share hardware and software with the world.
 *   *Every person who starred, forked, or gave feedback on my repositories — thank you!*
-
----
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                RESOURCES & LINKS                        -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
-## 🔗 Resources & Links
-
-| Resource | Link |
-| :--- | :--- |
-| 🌐 Portfolio Website | [prolayjitbiswas.vercel.app](https://prolayjitbiswas.vercel.app/) |
-| 💼 LinkedIn Profile | [linkedin.com/in/prolayjit-biswas](https://www.linkedin.com/in/prolayjit-biswas/) |
-| 🐙 GitHub Profile | [github.com/Prolayjit-B14](https://github.com/Prolayjit-B14) |
-| 🧠 LeetCode | [leetcode.com/u/Pro14B](https://leetcode.com/u/Pro14B/) |
-| 🐦 Twitter / X | [@pro_lay04](https://x.com/pro_lay04) |
-| 📸 Instagram | [@pro_lay04](https://www.instagram.com/pro_lay04/) |
-| 📧 Email | [prolayjitbiswas2004@gmail.com](mailto:prolayjitbiswas2004@gmail.com) |
-| 🎓 University | [MAKAUT](https://makautwb.ac.in/) |
 
 ---
 
