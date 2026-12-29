@@ -4,14 +4,14 @@
 <!--                    HERO / INTRODUCTION                  -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a365d&height=160&section=header&text=Prolayjit%20Biswas&fontSize=44&fontColor=00F2FF&fontAlignY=38&desc=Electronics%20(VLSI)%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20IoT%20%E2%80%A2%20PCB%20Design&descAlignY=62&descSize=16&descColor=CBD5E1&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a365d&height=160&section=header&text=Prolayjit%20Biswas&fontSize=44&fontColor=00F2FF&fontAlignY=38&desc=B.Tech%20Electronics%20(VLSI)%20%E2%80%A2%20Arduino%2C%20ESP32%20%26%20IoT%20%E2%80%A2%20Web&descAlignY=62&descSize=16&descColor=CBD5E1&animation=fadeIn" width="100%" />
 
 **Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal** · `Batch 2024–2028`
 
 <br>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=720&height=35&lines=Digital+IC+%26+RTL+Design+(Verilog+%7C+Vivado+%7C+Cadence);PCB+Design+%26+Embedded+Firmware+(KiCad+%7C+ESP32);Bridging+Hardware+%26+Full-Stack+Web+Dashboards" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=720&height=35&lines=Verilog+HDL+%26+Cadence+Virtuoso+Coursework;Arduino+%26+ESP32+IoT+Projects;Building+Simple+Web+Dashboards+for+Sensor+Data" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -32,45 +32,47 @@
 
 </div>
 
-## 🚀 About & Innovation Showcase
+---
+
+## About
 
 <div align="center">
-## 🚀 About & Innovation Showcase
 
-<div align="center">
-
-### **Building at the Intersection of Hardware & Software**
+### **What I Work On**
 
 <table>
 <tr>
 <td align="center" width="25%">
   <img src="https://img.icons8.com/fluency/96/processor.png" width="44" alt="VLSI & RTL"/><br>
-  <b>VLSI & RTL</b><br>
-  <sub>Verilog, CMOS & FPGA</sub>
+  <b>VLSI & Digital</b><br>
+  <sub>Verilog, Cadence & Vivado</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/electronics.png" width="44" alt="PCB & Embedded"/><br>
-  <b>PCB & Embedded</b><br>
-  <sub>KiCad, ESP32 & 8051</sub>
+  <img src="https://img.icons8.com/fluency/96/electronics.png" width="44" alt="Arduino & ESP32"/><br>
+  <b>Arduino & ESP32</b><br>
+  <sub>Sensors, Controls & Prototypes</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/wifi.png" width="44" alt="IoT & RF Comms"/><br>
-  <b>IoT & RF Comms</b><br>
-  <sub>LoRa, nRF24 & MQTT</sub>
+  <img src="https://img.icons8.com/fluency/96/wifi.png" width="44" alt="IoT & Wireless"/><br>
+  <b>IoT & Wireless</b><br>
+  <sub>LoRa, nRF24L01 & MQTT</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/96/web.png" width="44" alt="Web + Hardware"/><br>
-  <b>Web + Hardware</b><br>
-  <sub>Next.js & React Apps</sub>
+  <img src="https://img.icons8.com/fluency/96/web.png" width="44" alt="Web Dashboards"/><br>
+  <b>Web Dashboards</b><br>
+  <sub>React, Next.js & Firebase</sub>
 </td>
 </tr>
 </table>
 
 <br>
 
-*"Undergraduate B.Tech student in **Electronics Engineering (VLSI Design & Technology)** at MAKAUT, West Bengal. Focused on digital IC/RTL design, embedded systems, IoT hardware, and PCB design — bridging the gap between code and physical hardware from the ground up."*
+*"Undergraduate B.Tech student in **Electronics Engineering (VLSI Design & Technology)** at MAKAUT, West Bengal. I build Arduino and ESP32 IoT projects, work on Verilog and Cadence Virtuoso labs for coursework, and make simple web dashboards for sensor data."*
 
 </div>
+
+---
+
 ## Skills & Tools
 
 <div align="center">
@@ -114,7 +116,6 @@
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,autocad,matlab,latex&theme=dark)](https://skillicons.dev)
 
 </div>
-
 ## 🏗️ Featured Projects
 
 <table>
