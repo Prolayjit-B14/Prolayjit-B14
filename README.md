@@ -4,28 +4,33 @@
 <!--                    HERO / INTRODUCTION                  -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,19&height=140&section=header&text=Prolayjit%20Biswas&fontSize=42&fontColor=00F2FF&animation=fadeIn&fontAlignY=38&desc=Electronics%20(VLSI)%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20IoT%20%E2%80%A2%20PCB%20Design&descAlignY=62&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a365d&height=160&section=header&text=Prolayjit%20Biswas&fontSize=44&fontColor=00F2FF&fontAlignY=38&desc=Electronics%20(VLSI)%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20IoT%20%E2%80%A2%20PCB%20Design&descAlignY=62&descSize=16&descColor=CBD5E1&animation=fadeIn" width="100%" />
 
-**Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal** | Batch 2024–2028
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=20&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&multiline=false&width=600&height=45&lines=Learning+Electronics+%E2%9A%A1+Code+%2B+Circuits;Routing+PCBs+%7C+Writing+Firmware;Building+IoT+Projects+%7C+VLSI+%26+RTL+Design" alt="Typing Animation" />
-</p>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Prolayjit-B14)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prolayjit-biswas/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://prolayjitbiswas.vercel.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Pro14B/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pro_lay04)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prolayjitbiswas14112004@gmail.com)
+**Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal** · `Batch 2024–2028`
 
 <br>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Prolayjit-B14&color=00F2FF&style=flat-square&label=Profile+Views)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=580&height=35&lines=Digital+IC+%26+RTL+Design+(Verilog+%7C+Vivado+%7C+Cadence);PCB+Design+%26+Embedded+Firmware+(KiCad+%7C+ESP32);Bridging+Hardware+%26+Full-Stack+Web+Dashboards" alt="Typing SVG" />
+</a>
+
+<br><br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prolayjit-biswas/)
+&nbsp;
+[![Portfolio](https://img.shields.io/badge/Portfolio-00F2FF?style=for-the-badge&logo=vercel&logoColor=0d1117)](https://prolayjitbiswas.vercel.app/)
+&nbsp;
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0d1117)](https://leetcode.com/u/Pro14B/)
+&nbsp;
+[![X](https://img.shields.io/badge/X-1F2937?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pro_lay04)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prolayjitbiswas14112004@gmail.com)
+
+<br><br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Prolayjit-B14&color=00b4d8&style=flat-square&label=Profile+Views)
 
 </div>
-
----
 
 ## 🚀 About & Innovation Showcase
 
