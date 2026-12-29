@@ -71,49 +71,49 @@
 *"Undergraduate B.Tech student in **Electronics Engineering (VLSI Design & Technology)** at MAKAUT, West Bengal. Focused on digital IC/RTL design, embedded systems, IoT hardware, and PCB design — bridging the gap between code and physical hardware from the ground up."*
 
 </div>
-
-## 🛠️ Complete Tech Arsenal
+## Skills & Tools
 
 <div align="center">
 
-**🔧 VLSI, RTL & EDA Tools**
+**VLSI & EDA Tools**
 <br>
-![Verilog](https://img.shields.io/badge/Verilog_HDL-FF6B35?style=flat-square&logo=v&logoColor=white)
-![Cadence](https://img.shields.io/badge/Cadence_Virtuoso_(gpdk090)-2E7D32?style=flat-square&logoColor=white)
-![Spectre](https://img.shields.io/badge/Spectre_&_Assura_DRC/LVS-1565C0?style=flat-square&logoColor=white)
-![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=flat-square&logo=xilinx&logoColor=white)
-![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog_&_GTKWave-4B5563?style=flat-square&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog_HDL-161b22?style=flat-square&logo=v&logoColor=FF6B35)
+![Cadence](https://img.shields.io/badge/Cadence_Virtuoso_(gpdk090)-161b22?style=flat-square&logoColor=white)
+![Spectre](https://img.shields.io/badge/Spectre_&_Assura-161b22?style=flat-square&logoColor=white)
+![Vivado](https://img.shields.io/badge/Xilinx_Vivado-161b22?style=flat-square&logo=xilinx&logoColor=E01F27)
+![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog_&_GTKWave-161b22?style=flat-square&logoColor=white)
+![OpenLane](https://img.shields.io/badge/OpenLane_(sky130)-161b22?style=flat-square&logoColor=white)
+![Yosys](https://img.shields.io/badge/Yosys_&_Verilator-161b22?style=flat-square&logoColor=white)
+![Xschem](https://img.shields.io/badge/Xschem_&_Ngspice-161b22?style=flat-square&logoColor=white)
+![KLayout](https://img.shields.io/badge/Magic_&_KLayout-161b22?style=flat-square&logoColor=white)
 
 <br>
 
-**⚡ Embedded, Hardware & IoT**
+**Hardware & IoT**
 <br>
 [![Hardware](https://skillicons.dev/icons?i=c,cpp,arduino,python&theme=dark)](https://skillicons.dev)
 <br>
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![8051](https://img.shields.io/badge/8051_/_8085_/_8086-374151?style=flat-square&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-006DB6?style=flat-square&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![LoRa](https://img.shields.io/badge/LoRa_SX1278-00979D?style=flat-square&logoColor=white)
-![nRF24L01](https://img.shields.io/badge/nRF24L01-1E3A8A?style=flat-square&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32_/_ESP32--CAM-161b22?style=flat-square&logo=espressif&logoColor=E7352C)
+![8051](https://img.shields.io/badge/8051_/_8085_/_8086-161b22?style=flat-square&logoColor=white)
+![nRF24L01](https://img.shields.io/badge/nRF24L01-161b22?style=flat-square&logoColor=white)
+![LoRa](https://img.shields.io/badge/LoRa-161b22?style=flat-square&logoColor=white)
+![GPS](https://img.shields.io/badge/NEO--6M_GPS-161b22?style=flat-square&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-161b22?style=flat-square&logo=mqtt&logoColor=A855F7)
+![KiCad](https://img.shields.io/badge/KiCad-161b22?style=flat-square&logo=kicad&logoColor=314CB0)
 
 <br>
 
-**💻 Full-Stack Web & Cloud**
+**Web & Backend**
 <br>
-[![Web](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,firebase,postgres,mongodb&theme=dark)](https://skillicons.dev)
+[![Web](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,nodejs,firebase,mongodb&theme=dark)](https://skillicons.dev)
 
 <br>
 
-**🎨 Dev & Engineering Tools**
+**Other Tools**
 <br>
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,autocad,matlab,latex&theme=dark)](https://skillicons.dev)
 
 </div>
-
----
 
 ## 🏗️ Featured Projects
 
