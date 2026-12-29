@@ -35,39 +35,42 @@
 ## 🚀 About & Innovation Showcase
 
 <div align="center">
+## 🚀 About & Innovation Showcase
 
-### 🎨 **Building at the Intersection of Hardware & Software**
+<div align="center">
+
+### **Building at the Intersection of Hardware & Software**
 
 <table>
 <tr>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/64/000000/microchip.png" width="48"/><br>
-  <sub><b>VLSI & RTL</b></sub><br>
+  <img src="https://img.icons8.com/fluency/96/processor.png" width="44" alt="VLSI & RTL"/><br>
+  <b>VLSI & RTL</b><br>
   <sub>Verilog, CMOS & FPGA</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/64/000000/electronics.png" width="48"/><br>
-  <sub><b>PCB & Embedded</b></sub><br>
-  <sub>KiCad, ESP32 & 8051/8086</sub>
+  <img src="https://img.icons8.com/fluency/96/electronics.png" width="44" alt="PCB & Embedded"/><br>
+  <b>PCB & Embedded</b><br>
+  <sub>KiCad, ESP32 & 8051</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/64/000000/cloud-computing.png" width="48"/><br>
-  <sub><b>IoT & RF Comms</b></sub><br>
+  <img src="https://img.icons8.com/fluency/96/wifi.png" width="44" alt="IoT & RF Comms"/><br>
+  <b>IoT & RF Comms</b><br>
   <sub>LoRa, nRF24 & MQTT</sub>
 </td>
 <td align="center" width="25%">
-  <img src="https://img.icons8.com/fluency/64/000000/web.png" width="48"/><br>
-  <sub><b>Web + Hardware</b></sub><br>
-  <sub>Next.js & React Dashboards</sub>
+  <img src="https://img.icons8.com/fluency/96/web.png" width="44" alt="Web + Hardware"/><br>
+  <b>Web + Hardware</b><br>
+  <sub>Next.js & React Apps</sub>
 </td>
 </tr>
 </table>
 
-> *"Undergraduate B.Tech student in **Electronics Engineering (VLSI Design & Technology)** at MAKAUT, West Bengal. Focused on digital IC/RTL design, embedded systems, IoT hardware, and PCB design — bridging the gap between code and physical hardware from the ground up."*
+<br>
+
+*"Undergraduate B.Tech student in **Electronics Engineering (VLSI Design & Technology)** at MAKAUT, West Bengal. Focused on digital IC/RTL design, embedded systems, IoT hardware, and PCB design — bridging the gap between code and physical hardware from the ground up."*
 
 </div>
-
----
 
 ## 🛠️ Complete Tech Arsenal
 
