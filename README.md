@@ -4,15 +4,13 @@
 <!--                    HERO / INTRODUCTION                  -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=36&lines=VLSI+Design+%E2%80%A2+RTL+%26+CMOS+Circuits;Verilog+HDL+%E2%80%A2+Cadence+Virtuoso+%E2%80%A2+Vivado;Embedded+C+%E2%80%A2+Arduino%2C+ESP32+%26+IoT" alt="Typing Animation" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a365d&height=160&section=header&text=Prolayjit%20Biswas&fontSize=44&fontColor=00F2FF&fontAlignY=38&desc=B.Tech%20Electronics%20(VLSI)%20%E2%80%A2%20Arduino%2C%20ESP32%20%26%20IoT&descAlignY=62&descSize=16&descColor=CBD5E1&animation=fadeIn" width="100%" />
 
 **Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal** · `Batch 2024–2028`
 
 <br>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=720&height=35&lines=Verilog+HDL+%26+Cadence+Virtuoso+Coursework;Arduino+%26+ESP32+IoT+Projects;Building+Simple+Web+Dashboards+for+Sensor+Data" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=36&lines=Digital+IC+%26+RTL+Design+%7C+Verilog+HDL;CMOS+Schematic%2C+Layout+%26+DRC%2FLVS+Flow;Embedded+C+%26+IoT+Prototyping" alt="Typing Animation" />
 
 <br><br>
 
