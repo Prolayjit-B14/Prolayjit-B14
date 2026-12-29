@@ -79,13 +79,13 @@
 <br>
 ![Verilog](https://img.shields.io/badge/Verilog_HDL-161b22?style=flat-square&logo=v&logoColor=FF6B35)
 ![Cadence](https://img.shields.io/badge/Cadence_Virtuoso_(gpdk090)-161b22?style=flat-square&logoColor=white)
-![Spectre](https://img.shields.io/badge/Spectre_&_Assura-161b22?style=flat-square&logoColor=white)
+![Spectre](https://img.shields.io/badge/Spectre_%26_Assura-161b22?style=flat-square&logoColor=white)
 ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-161b22?style=flat-square&logo=xilinx&logoColor=E01F27)
-![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog_&_GTKWave-161b22?style=flat-square&logoColor=white)
+![Icarus Verilog](https://img.shields.io/badge/Icarus_Verilog_%26_GTKWave-161b22?style=flat-square&logoColor=white)
 ![OpenLane](https://img.shields.io/badge/OpenLane_(sky130)-161b22?style=flat-square&logoColor=white)
-![Yosys](https://img.shields.io/badge/Yosys_&_Verilator-161b22?style=flat-square&logoColor=white)
-![Xschem](https://img.shields.io/badge/Xschem_&_Ngspice-161b22?style=flat-square&logoColor=white)
-![KLayout](https://img.shields.io/badge/Magic_&_KLayout-161b22?style=flat-square&logoColor=white)
+![Yosys](https://img.shields.io/badge/Yosys_%26_Verilator-161b22?style=flat-square&logoColor=white)
+![Xschem](https://img.shields.io/badge/Xschem_%26_Ngspice-161b22?style=flat-square&logoColor=white)
+![KLayout](https://img.shields.io/badge/Magic_%26_KLayout-161b22?style=flat-square&logoColor=white)
 
 <br>
 
@@ -93,8 +93,8 @@
 <br>
 [![Hardware](https://skillicons.dev/icons?i=c,cpp,arduino,python&theme=dark)](https://skillicons.dev)
 <br>
-![ESP32](https://img.shields.io/badge/ESP32_/_ESP32--CAM-161b22?style=flat-square&logo=espressif&logoColor=E7352C)
-![8051](https://img.shields.io/badge/8051_/_8085_/_8086-161b22?style=flat-square&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32_%2F_ESP32--CAM-161b22?style=flat-square&logo=espressif&logoColor=E7352C)
+![8051](https://img.shields.io/badge/8051_%2F_8085_%2F_8086-161b22?style=flat-square&logoColor=white)
 ![nRF24L01](https://img.shields.io/badge/nRF24L01-161b22?style=flat-square&logoColor=white)
 ![LoRa](https://img.shields.io/badge/LoRa-161b22?style=flat-square&logoColor=white)
 ![GPS](https://img.shields.io/badge/NEO--6M_GPS-161b22?style=flat-square&logoColor=white)
@@ -114,6 +114,9 @@
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,autocad,matlab,latex&theme=dark)](https://skillicons.dev)
 
 </div>
+
+---
+
 ## 🏗️ Featured Projects
 
 <table>
