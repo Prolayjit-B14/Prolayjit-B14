@@ -11,7 +11,7 @@
 <br>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=580&height=35&lines=Digital+IC+%26+RTL+Design+(Verilog+%7C+Vivado+%7C+Cadence);PCB+Design+%26+Embedded+Firmware+(KiCad+%7C+ESP32);Bridging+Hardware+%26+Full-Stack+Web+Dashboards" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00F2FF&center=true&vCenter=true&width=720&height=35&lines=Digital+IC+%26+RTL+Design+(Verilog+%7C+Vivado+%7C+Cadence);PCB+Design+%26+Embedded+Firmware+(KiCad+%7C+ESP32);Bridging+Hardware+%26+Full-Stack+Web+Dashboards" alt="Typing SVG" />
 </a>
 
 <br><br>
