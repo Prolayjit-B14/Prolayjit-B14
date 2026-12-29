@@ -4,7 +4,7 @@
 <!--                    HERO / INTRODUCTION                  -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a365d&height=160&section=header&text=Prolayjit%20Biswas&fontSize=44&fontColor=00F2FF&fontAlignY=38&desc=B.Tech%20Electronics%20(VLSI)%20%E2%80%A2%20Arduino%2C%20ESP32%20%26%20IoT%20%E2%80%A2%20Web&descAlignY=62&descSize=16&descColor=CBD5E1&animation=fadeIn" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=36&lines=VLSI+Design+%E2%80%A2+RTL+%26+CMOS+Circuits;Verilog+HDL+%E2%80%A2+Cadence+Virtuoso+%E2%80%A2+Vivado;Embedded+C+%E2%80%A2+Arduino%2C+ESP32+%26+IoT" alt="Typing Animation" />
 
 **Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal** · `Batch 2024–2028`
 
@@ -121,7 +121,11 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+</div>
 
+---
+
+## 🏗️ Featured Projects
 ### 🤖 [RescueBOT Rover](https://github.com/Prolayjit-B14/RescueBOT)
 Multi-MCU disaster-response exploration rover with dual ESP32 + Arduino architecture.
 - **Comms:** nRF24L01 control + LoRa SX1278 telemetry (>1 km range)
