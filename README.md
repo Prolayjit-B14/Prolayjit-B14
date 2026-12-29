@@ -4,7 +4,7 @@
 <!--                    HERO / INTRODUCTION                  -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a365d&height=160&section=header&text=Prolayjit%20Biswas&fontSize=44&fontColor=00F2FF&fontAlignY=38&desc=B.Tech%20Electronics%20(VLSI)%20%E2%80%A2%20Arduino%2C%20ESP32%20%26%20IoT&descAlignY=62&descSize=16&descColor=CBD5E1&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,19&height=140&section=header&text=Prolayjit%20Biswas&fontSize=42&fontColor=00F2FF&animation=fadeIn&fontAlignY=38&desc=Electronics%20(VLSI)%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20IoT%20%E2%80%A2%20PCB%20Design&descAlignY=62&descSize=16" width="100%" />
 
 **Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal** · `Batch 2024–2028`
 
